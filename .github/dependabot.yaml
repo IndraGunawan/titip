@@ -11,27 +11,10 @@ updates:
     cooldown:
       default-days: 7
   - package-ecosystem: gomod
-    directory: /
-    schedule:
-      interval: weekly
-    groups:
-      go-modules:
-        patterns:
-          - "*"
-    cooldown:
-      default-days: 7
-  - package-ecosystem: gomod
-    directory: /adapter/caddy
-    schedule:
-      interval: weekly
-    groups:
-      go-modules:
-        patterns:
-          - "*"
-    cooldown:
-      default-days: 7
-  - package-ecosystem: gomod
-    directory: /storage/redis
+    directories: 
+      - /
+      - /adapter/caddy
+      - /storage/redis
     schedule:
       interval: weekly
     groups:
