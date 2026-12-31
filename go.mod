@@ -4,7 +4,7 @@ go 1.26.1
 
 require (
 	github.com/klauspost/compress v1.21.0
-	github.com/pierrec/lz4/v4 v4.1.35
+	github.com/pierrec/lz4/v4 v4.2.0
 	github.com/pquerna/cachecontrol v0.2.0
 	github.com/prometheus/client_golang v1.25.0
 	golang.org/x/sync v0.25.0

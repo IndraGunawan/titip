@@ -4,7 +4,7 @@ go 1.26.1
 
 require (
 	github.com/indragunawan/titip v0.7.1
-	github.com/redis/rueidis v1.0.80
+	github.com/redis/rueidis v1.0.81
 	google.golang.org/protobuf v1.36.12
 )
 
